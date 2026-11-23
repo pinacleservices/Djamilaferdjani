@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Dr Djamila Ferdjani, médecin, entrepreneuse et militante philanthrope nigérienne, première femme présidente de la Fédération nigérienne de basketball en 2008.">
+<meta property="og:title" content="Dr Djamila Ferdjani">
+<meta property="og:description" content="Médecin, entrepreneuse et pionnière du sport au Niger.">
+<meta property="og:image" content="media/portrait.jpg">
+<meta property="og:type" content="website">
+<style>html,body{margin:0} img{max-width:100%} [hidden]{display:none!important}</style>
+<title>Dr Djamila Ferdjani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
+<style>
+/* Layout: alternating near-black green bands and soft grey bands, rounded cards, saffron pills (single deliberate look) */
+:root {
+  --night: #0c1a14;
+  --night-2: #13261d;
+  --night-3: #1a3227;
+  --leaf: #1f7a52;
+  --gold: #f2b928;
+  --gold-2: #e09e12;
+  --mist: #f3f5f4;
+  --white: #ffffff;
+  --ink: #111915;
+  --ink-soft: #4b5a52;
+  --on-night: #f2f6f4;
+  --on-night-soft: #b7c8bf;
+  --line-night: rgba(255,255,255,.12);
+  --font: "Poppins", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --r-lg: 28px;
+  --r-md: 20px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html { overflow-x: clip; }
+body { background: var(--mist); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.7; overflow-x: hidden; }
+img, video { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; text-wrap: balance; line-height: 1.15; }
+p { margin: 0; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 1160px; margin-inline: auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+.eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 15px 30px; border-radius: 999px; font-weight: 600; text-decoration: none; border: 0; font: inherit; font-weight: 600; cursor: pointer; transition: transform .25s ease, box-shadow .25s ease, background .25s ease; }
+.btn svg { width: 20px; height: 20px; transition: transform .25s ease; }
+.btn:hover { transform: translateY(-2px); }
+.btn:hover svg { transform: translateX(4px); }
+.btn-gold { background: var(--gold); color: var(--night); box-shadow: 0 10px 24px -10px rgba(242,185,40,.8); }
+.btn-white { background: var(--white); color: var(--night); }
+.btn-dark { background: var(--night); color: var(--white); }
+.pill-title { display: inline-flex; align-items: center; gap: 10px; padding: 12px 28px; border-radius: 999px; background: var(--white); color: var(--night); font-weight: 700; }
+
+/* ---------- header ---------- */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--white); }
+.header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #e5ebe8; }
+.header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-block: 14px; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--night); }
+.logo-mark { position: relative; width: 34px; height: 44px; flex: none; }
+.logo-mark i { position: absolute; width: 15px; height: 36px; border-radius: 10px; transform: rotate(14deg); }
+.logo-mark i:first-child { left: 2px; top: 6px; background: var(--leaf); }
+.logo-mark i:last-child { left: 15px; top: 0; background: var(--gold); }
+.logo-text { display: grid; line-height: 1; }
+.logo-text b { font-size: 1.15rem; font-weight: 800; }
+.logo-text span { font-size: 1.15rem; font-weight: 800; color: var(--gold-2); }
+.logo-text small { font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin-top: 4px; }
+.nav { display: flex; align-items: center; gap: 6px; }
+.nav a { text-decoration: none; font-weight: 500; font-size: .92rem; padding: 8px 14px; border-radius: 999px; color: var(--ink); transition: background .2s, color .2s; }
+.nav a:hover { background: var(--mist); color: var(--gold-2); }
+.nav a.cta { background: var(--night); color: var(--white); }
+.nav a.cta:hover { background: var(--gold); color: var(--night); }
+.burger { display: none; width: 46px; height: 46px; border-radius: 14px; border: 0; background: var(--mist); cursor: pointer; place-items: center; }
+.burger span { display: block; width: 22px; height: 2.5px; border-radius: 2px; background: var(--night); position: relative; transition: background .2s; }
+.burger span::before, .burger span::after { content: ""; position: absolute; left: 0; width: 22px; height: 2.5px; border-radius: 2px; background: var(--night); transition: transform .3s ease, top .3s ease; }
+.burger span::before { top: -7px; } .burger span::after { top: 7px; }
+.burger[aria-expanded="true"] span { background: transparent; }
+.burger[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
+.burger[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
+@media (max-width: 900px) {
+  .burger { display: grid; }
+  .nav { position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 0; background: var(--white); border-radius: 0 0 var(--r-lg) var(--r-lg); box-shadow: 0 30px 40px -20px rgba(0,0,0,.25); padding: 8px max(18px, env(safe-area-inset-right, 0px)) 18px max(18px, env(safe-area-inset-left, 0px)); clip-path: inset(0 0 100% 0); visibility: hidden; transition: clip-path .45s cubic-bezier(.2,.8,.2,1), visibility 0s .45s; }
+  .nav.open { clip-path: inset(0 0 0 0); visibility: visible; transition: clip-path .45s cubic-bezier(.2,.8,.2,1); }
+  .nav a { padding: 14px 16px; border-radius: 14px; font-size: 1.05rem; font-weight: 600; }
+  .nav a.cta { margin-top: 8px; text-align: center; }
+}
+
+/* ---------- hero ---------- */
+.hero { position: relative; overflow: hidden; background: var(--night); color: var(--on-night); border-radius: 0 0 var(--r-lg) var(--r-lg); min-height: 620px; display: grid; align-items: center; }
+.hero-bg { position: absolute; inset: 0; }
+.hero-bg img { position: absolute; right: 0; top: 0; height: 100%; width: 62%; object-fit: cover; object-position: 50% 30%; animation: kenburns 22s ease-in-out infinite alternate; }
+.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--night) 34%, rgba(12,26,20,.85) 50%, rgba(12,26,20,.25) 75%, rgba(12,26,20,.1)), linear-gradient(0deg, var(--night) 0%, transparent 30%); }
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.1) translateX(-2%); } }
+.hero .wrap { position: relative; z-index: 2; width: 100%; padding-block: 110px 120px; }
+.hero-text { max-width: 640px; }
+.hero h1 { font-size: clamp(2.3rem, 1.5rem + 3.4vw, 4.2rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.08; margin-top: 14px; }
+.hero h1 .gold { color: var(--gold); }
+.hero .lead { margin-top: 24px; font-size: clamp(1.02rem, 1rem + .35vw, 1.2rem); font-weight: 300; color: var(--on-night-soft); max-width: 52ch; }
+.hero .actions { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px; }
+.btn-outline { background: transparent; color: var(--white); box-shadow: inset 0 0 0 2px var(--white); }
+.btn-outline:hover { background: var(--white); color: var(--night); }
+@media (max-width: 860px) {
+  .hero { min-height: 0; align-items: end; }
+  .hero-bg img { width: 100%; height: 62%; object-position: 50% 25%; }
+  .hero-bg::after { background: linear-gradient(0deg, var(--night) 42%, rgba(12,26,20,.55) 62%, rgba(12,26,20,.05) 100%); }
+  .hero .wrap { padding-block: 300px 56px; }
+}
+
+/* ---------- generic sections ---------- */
+section { padding-block: 90px; }
+.center-head { text-align: center; max-width: 720px; margin: 0 auto 48px; display: grid; gap: 16px; justify-items: center; }
+.center-head h2 { font-size: clamp(2rem, 1.5rem + 2.2vw, 3.1rem); font-weight: 600; }
+.center-head p { font-size: 1.08rem; color: var(--ink-soft); }
+.dark { background: var(--night); color: var(--on-night); border-radius: var(--r-lg); }
+.dark .center-head p { color: var(--on-night-soft); }
+
+/* intro: video + causes */
+.intro { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto auto; gap: 22px; margin-top: 48px; }
+.intro .video-card { grid-row: 1 / span 2; }
+.message { background: var(--night); color: var(--on-night); display: grid; align-content: center; gap: 16px; }
+.message h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.25; color: var(--white); }
+.message p { color: var(--on-night-soft); font-weight: 300; }
+.message p.sig { color: var(--gold); font-weight: 600; font-style: italic; }
+.card { background: var(--white); border-radius: var(--r-lg); padding: 30px; transition: transform .35s ease, box-shadow .35s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 30px 50px -30px rgba(12,26,20,.35); }
+.video-card { display: grid; grid-template-columns: 250px 1fr; gap: 28px; align-items: center; }
+.video-card video { border-radius: var(--r-md); aspect-ratio: 9 / 16; object-fit: cover; width: 100%; background: var(--night); }
+.video-card h3 { font-size: 1.35rem; font-weight: 700; }
+.video-card p { margin-top: 12px; color: var(--ink-soft); }
+.video-card .btn { margin-top: 22px; }
+.causes { background: linear-gradient(160deg, #f5c94a, var(--gold-2)); color: var(--white); display: grid; align-content: center; gap: 22px; }
+.causes h3 { font-size: 1.7rem; font-weight: 500; line-height: 1.25; }
+.causes ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.causes li { display: flex; gap: 14px; align-items: center; font-weight: 600; font-size: 1.08rem; }
+.causes li svg { width: 30px; height: 30px; flex: none; }
+@media (max-width: 1000px) { .intro { grid-template-columns: 1fr 1fr; } .intro .video-card { grid-column: 1 / -1; grid-row: auto; } }
+@media (max-width: 700px) { .intro { grid-template-columns: 1fr; } }
+@media (max-width: 620px) { .video-card { grid-template-columns: 1fr; } .video-card video { max-width: 280px; } }
+
+/* qui est */
+.who { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; padding: 72px clamp(22px, 5vw, 64px); }
+.who h2 { font-size: clamp(2rem, 1.5rem + 2.2vw, 3rem); font-weight: 600; margin-top: 12px; }
+.who .txt { display: grid; gap: 18px; color: var(--on-night-soft); font-weight: 300; font-size: 1.06rem; min-width: 0; }
+.who .txt strong { color: var(--white); font-weight: 600; }
+.roles { display: grid; gap: 18px; min-width: 0; }
+.role { background: var(--night-2); border: 1px solid var(--line-night); border-radius: var(--r-md); padding: 24px; display: grid; grid-template-columns: 74px 1fr; gap: 22px; align-items: center; transition: transform .35s ease, border-color .35s ease, background .35s ease; }
+.role:hover { transform: translateX(6px); border-color: var(--gold); background: var(--night-3); }
+.icon { width: 74px; height: 74px; border-radius: 50%; background: var(--gold); display: grid; place-items: center; color: var(--night); }
+.icon svg { width: 34px; height: 34px; }
+.role h3 { font-size: 1.3rem; font-weight: 600; color: var(--white); }
+.role p { margin-top: 4px; color: var(--on-night-soft); font-size: .96rem; }
+@media (max-width: 900px) { .who { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 440px) { .role { grid-template-columns: 1fr; } }
+
+/* chiffres */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.stat { background: var(--white); border-radius: var(--r-md); padding: 26px 22px; text-align: center; border-bottom: 4px solid var(--gold); }
+.stat b { display: block; font-size: clamp(2rem, 1.6rem + 1.4vw, 2.8rem); font-weight: 800; color: var(--leaf); line-height: 1; font-variant-numeric: tabular-nums; }
+.stat span { display: block; margin-top: 10px; font-size: .9rem; color: var(--ink-soft); line-height: 1.45; }
+@media (max-width: 860px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+/* guide cards */
+.guides { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.guide { text-align: center; display: grid; gap: 14px; justify-items: center; align-content: start; padding: 38px 28px; }
+.guide .icon { background: var(--night); color: var(--gold); transition: transform .5s ease; }
+.guide:hover .icon { transform: rotate(-12deg) scale(1.06); }
+.guide h3 { font-size: 1.3rem; font-weight: 700; }
+.guide p { color: var(--ink-soft); font-size: .98rem; }
+@media (max-width: 900px) { .guides { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } }
+
+/* biographie */
+.bio { padding: 72px clamp(22px, 6vw, 96px); }
+.bio .center-head { margin-bottom: 40px; }
+.bio-body { max-width: 760px; margin: 0 auto; display: grid; gap: 22px; font-weight: 300; font-size: 1.06rem; color: var(--on-night-soft); }
+.bio-body strong { color: var(--white); font-weight: 600; }
+.bio-body h3 { margin-top: 18px; font-size: 1.45rem; font-weight: 600; color: var(--gold); }
+.bio-quote { margin: 4px 0; padding: 20px 24px; border-left: 4px solid var(--gold); background: var(--night-2); border-radius: 0 var(--r-md) var(--r-md) 0; font-style: italic; font-size: 1.12rem; color: var(--white); font-weight: 400; }
+.bio-photo { float: right; width: 230px; margin: 6px 0 16px 28px; border-radius: var(--r-md); border: 4px solid var(--night-3); }
+@media (max-width: 640px) { .bio-photo { float: none; width: 100%; max-width: 280px; margin: 0 auto; } }
+
+/* timeline */
+.tl { list-style: none; margin: 0 auto; padding: 0; max-width: 860px; position: relative; }
+.tl::before { content: ""; position: absolute; left: 92px; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: linear-gradient(var(--gold), var(--leaf)); }
+.tl li { display: grid; grid-template-columns: 70px 1fr; gap: 50px; padding-block: 16px; position: relative; }
+.tl li::before { content: ""; position: absolute; left: 85px; top: 26px; width: 17px; height: 17px; border-radius: 50%; background: var(--white); border: 4px solid var(--gold); }
+.tl .yr { font-weight: 800; font-size: 1.3rem; color: var(--leaf); text-align: right; font-variant-numeric: tabular-nums; padding-top: 12px; }
+.tl .box { background: var(--white); border-radius: var(--r-md); padding: 18px 22px; transition: transform .3s ease, box-shadow .3s ease; min-width: 0; }
+.tl .box:hover { transform: translateX(6px); box-shadow: 0 20px 36px -26px rgba(12,26,20,.4); }
+.tl h3 { font-size: 1.05rem; font-weight: 700; }
+.tl p { margin-top: 4px; color: var(--ink-soft); font-size: .94rem; }
+.tl li.key .box { background: var(--night); color: var(--white); }
+.tl li.key .box p { color: var(--on-night-soft); }
+@media (max-width: 560px) {
+  .tl::before { left: 8px; } .tl li { grid-template-columns: 1fr; gap: 6px; padding-left: 34px; }
+  .tl li::before { left: 1px; top: 18px; } .tl .yr { text-align: left; padding-top: 0; }
+}
+
+/* distinctions */
+.honours { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.honour { background: var(--night-2); border: 1px solid var(--line-night); border-radius: var(--r-md); padding: 28px; display: grid; gap: 14px; align-content: start; transition: transform .35s ease, border-color .35s ease; }
+.honour:hover { transform: translateY(-6px); border-color: var(--gold); }
+.honour .tag { justify-self: start; background: var(--gold); color: var(--night); font-weight: 700; padding: 4px 14px; border-radius: 999px; font-size: .9rem; }
+.honour p { color: var(--on-night); }
+@media (max-width: 860px) { .honours { grid-template-columns: 1fr; } }
+
+/* médias */
+.medias { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.media { display: grid; gap: 16px; align-content: start; padding: 22px; }
+.media video { border-radius: var(--r-md); aspect-ratio: 9 / 16; object-fit: cover; width: 100%; background: var(--night); }
+.media h3 { font-size: 1.15rem; font-weight: 700; }
+.media p { color: var(--ink-soft); font-size: .94rem; }
+@media (max-width: 900px) { .medias { grid-template-columns: 1fr; max-width: 400px; margin-inline: auto; } }
+.gallery { margin-top: 40px; display: grid; grid-template-columns: .85fr 1.15fr; gap: 24px; align-items: center; }
+.gallery .txt { display: grid; gap: 14px; min-width: 0; }
+.gallery .txt h3 { font-size: 1.6rem; font-weight: 700; }
+.gallery .txt p { color: var(--ink-soft); }
+.gallery .txt blockquote { margin: 6px 0 0; padding-left: 18px; border-left: 4px solid var(--gold); font-style: italic; color: var(--ink); }
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 44%); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; min-width: 0; }
+.strip img { scroll-snap-align: start; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-md); }
+@media (max-width: 860px) { .gallery { grid-template-columns: 1fr; } .strip { grid-auto-columns: minmax(200px, 72%); } }
+.quote-card { margin-top: 24px; display: grid; grid-template-columns: 1fr 280px; gap: 28px; align-items: center; background: var(--night); color: var(--white); }
+.quote-card blockquote { margin: 0; font-size: clamp(1.25rem, 1.1rem + .8vw, 1.7rem); font-weight: 500; line-height: 1.45; }
+.quote-card blockquote::before { content: "\201C"; display: block; font-size: 4rem; line-height: .7; color: var(--gold); font-weight: 800; }
+.quote-card mark { background: var(--gold); color: var(--night); padding: 0 .2em; border-radius: 6px; }
+.quote-card img { border-radius: var(--r-md); }
+.quote-card:hover { box-shadow: 0 30px 50px -30px rgba(0,0,0,.6); }
+@media (max-width: 760px) { .quote-card { grid-template-columns: 1fr; } .quote-card img { max-width: 260px; } }
+
+/* contact */
+.contact { padding: 72px clamp(22px, 6vw, 80px); display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; position: relative; overflow: hidden; }
+.contact::after { content: ""; position: absolute; width: 360px; height: 360px; border-radius: 50%; right: -120px; bottom: -160px; background: radial-gradient(circle, rgba(242,185,40,.35), transparent 70%); }
+.contact h2 { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.8rem); font-weight: 600; margin-top: 10px; }
+.contact p { margin-top: 18px; color: var(--on-night-soft); font-weight: 300; font-size: 1.06rem; }
+.contact-box { position: relative; z-index: 1; background: var(--night-2); border: 1px solid var(--line-night); border-radius: var(--r-md); padding: 28px; display: grid; gap: 16px; min-width: 0; }
+.mailrow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.mail { font-size: clamp(1.05rem, 1rem + .5vw, 1.35rem); font-weight: 600; color: var(--white); text-decoration: none; word-break: break-all; }
+.copy-btn { border: 0; cursor: pointer; font: inherit; font-size: .82rem; font-weight: 600; padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.1); color: var(--on-night-soft); transition: background .2s, color .2s; }
+.copy-btn:hover { background: var(--gold); color: var(--night); }
+.socials { display: flex; flex-wrap: wrap; gap: 12px; }
+.social { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 999px; background: rgba(255,255,255,.08); color: var(--white); text-decoration: none; font-weight: 600; transition: background .25s, color .25s, transform .25s; }
+.social svg { width: 20px; height: 20px; color: var(--gold); transition: color .25s; }
+.social:hover { background: var(--gold); color: var(--night); transform: translateY(-3px); }
+.social:hover svg { color: var(--night); }
+.foot-social { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: center; }
+.foot-social a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; transition: color .2s; }
+.foot-social a:hover { color: var(--gold); }
+.foot-social svg { width: 22px; height: 22px; padding: 3px; border-radius: 6px; background: var(--gold); color: var(--night); }
+.todo { position: relative; z-index: 1; background: var(--night-2); border: 2px dashed rgba(242,185,40,.55); border-radius: var(--r-md); padding: 28px; display: grid; gap: 12px; }
+.todo b { color: var(--gold); }
+.todo span { display: flex; gap: 10px; align-items: center; color: var(--on-night-soft); }
+.todo span::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex: none; }
+@media (max-width: 860px) { .contact { grid-template-columns: 1fr; } }
+
+/* presse */
+.press { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.article { display: grid; gap: 12px; align-content: start; border-top: 4px solid var(--gold); text-decoration: none; color: inherit; }
+.article .meta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: .82rem; color: var(--ink-soft); }
+.article .meta .tag { background: var(--gold); color: var(--night); font-weight: 700; padding: 3px 12px; border-radius: 999px; text-transform: uppercase; letter-spacing: .05em; font-size: .72rem; }
+.article h3 { font-size: 1.12rem; font-weight: 600; line-height: 1.35; }
+.article .more { margin-top: 4px; font-weight: 700; color: var(--gold-2); display: inline-flex; gap: 8px; align-items: center; }
+.article .more svg { width: 18px; height: 18px; transition: transform .25s; }
+.article:hover .more svg { transform: translateX(5px); }
+@media (max-width: 960px) { .press { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .press { grid-template-columns: 1fr; } }
+/* publications */
+.posts { columns: 3 320px; column-gap: 22px; }
+.post { break-inside: avoid; margin: 0 0 22px; background: var(--white); border-radius: var(--r-md); padding: 20px; display: grid; gap: 14px; border-left: 4px solid transparent; transition: border-color .5s ease, transform .5s ease, box-shadow .5s ease, opacity .9s cubic-bezier(.2,.8,.2,1); }
+.post.is-active { border-left-color: var(--gold); transform: translateY(-4px); box-shadow: 0 28px 50px -30px rgba(12,26,20,.45); }
+.post-head { display: flex; align-items: center; gap: 12px; }
+.avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 2px var(--gold); }
+.who-line { display: grid; line-height: 1.25; min-width: 0; }
+.who-line b { display: inline-flex; align-items: center; gap: 6px; font-size: 1rem; }
+.verified { width: 18px; height: 18px; flex: none; }
+.who-line small { color: var(--ink-soft); font-size: .82rem; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.who-line .handle { margin-right: 4px; }
+.who-line .net { width: 14px; height: 14px; }
+.post-text { display: grid; gap: 8px; font-size: .97rem; line-height: 1.6; }
+.post-text.clamp { max-height: 15.5em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+.post-text.open { max-height: none; -webkit-mask-image: none; mask-image: none; }
+.more-btn { justify-self: start; border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: var(--gold-2); cursor: pointer; margin-top: -6px; }
+.post-img { width: 100%; height: auto; border-radius: 12px; }
+.post-stats { display: flex; gap: 18px; font-size: .86rem; color: var(--ink-soft); border-top: 1px solid #e3e9e6; padding-top: 12px; font-variant-numeric: tabular-nums; }
+.post-stats span { display: inline-flex; align-items: center; gap: 6px; }
+.post-stats svg { width: 17px; height: 17px; }
+.post-stats span:first-child svg { color: #1877f2; }
+.post-link { justify-self: start; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: .9rem; color: var(--leaf); text-decoration: none; }
+.post-link svg { width: 18px; height: 18px; transition: transform .25s; }
+.post-link:hover svg { transform: translateX(4px); }
+.posts-cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 18px; }
+/* info banner */
+.info { margin-top: 90px; background: linear-gradient(120deg, #f5c94a, var(--gold-2)); border-radius: var(--r-lg); padding: 40px clamp(22px, 5vw, 56px); display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; }
+.info h2 { font-size: clamp(1.7rem, 1.3rem + 1.6vw, 2.4rem); font-weight: 700; color: var(--night); }
+.info p { margin-top: 8px; color: #3b2c06; max-width: 60ch; }
+/* footer */
+footer { margin-top: 32px; background: var(--night); color: var(--on-night-soft); border-radius: var(--r-lg) var(--r-lg) 0 0; }
+footer .wrap { padding-block: 64px 30px; display: grid; gap: 36px; }
+.foot-top { display: grid; grid-template-columns: .8fr 1.4fr 1fr; gap: 40px; align-items: start; }
+.foot-contact { display: grid; gap: 12px; justify-items: start; }
+.foot-contact .btn { padding: 10px 22px; font-size: .9rem; }
+footer .logo { color: var(--white); }
+footer .logo-text small { color: var(--on-night-soft); }
+footer .about { margin-top: 18px; font-weight: 300; max-width: 52ch; }
+footer .about strong { color: var(--white); font-weight: 600; }
+footer h4 { margin: 0 0 14px; color: var(--white); font-size: 1.25rem; font-weight: 700; }
+footer nav { display: grid; gap: 8px; }
+footer nav a { text-decoration: none; transition: color .2s, padding .2s; }
+footer nav a:hover { color: var(--gold); padding-left: 6px; }
+.copy { border-top: 1px solid var(--line-night); padding-top: 22px; font-size: .86rem; text-align: center; }
+@media (max-width: 860px) { .foot-top { grid-template-columns: 1fr; } }
+
+/* back to top */
+.top-btn { position: fixed; right: max(18px, env(safe-area-inset-right, 0px)); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 15; width: 50px; height: 50px; border-radius: 16px; border: 0; background: var(--night); color: var(--gold); display: grid; place-items: center; cursor: pointer; opacity: 0; transform: translateY(20px); pointer-events: none; transition: opacity .3s, transform .3s, background .2s; box-shadow: 0 14px 28px -12px rgba(0,0,0,.5); }
+.top-btn.show { opacity: 1; transform: none; pointer-events: auto; }
+.top-btn:hover { background: var(--gold); color: var(--night); }
+.top-btn svg { width: 22px; height: 22px; }
+
+
+/* ---------- motion design (scroll) ---------- */
+.progress { position: fixed; left: 0; top: env(safe-area-inset-top, 0px); height: 4px; width: 100%; z-index: 40; background: linear-gradient(90deg, var(--gold), #ffe08a); transform-origin: 0 50%; transform: scaleX(var(--sp, 0)); }
+.js .reveal.pre { opacity: .12; transform: translateY(56px) scale(.97); }
+.js .reveal { transition: opacity .9s cubic-bezier(.2,.8,.2,1), transform .9s cubic-bezier(.2,.8,.2,1), background-color .55s ease, color .55s ease, border-color .55s ease, box-shadow .55s ease; }
+.js .reveal.pre.from-right { transform: translateX(70px); }
+.split .w { display: inline-block; transition: transform .8s cubic-bezier(.2,.8,.2,1), opacity .8s ease; transition-delay: calc(var(--i) * 60ms); }
+.js .split.pre .w { opacity: 0; transform: translateY(.7em) rotate(3deg); }
+.js .split.pre { opacity: 1; transform: none; }
+
+/* cards that light up when they reach the middle of the screen */
+.guide, .stat, .honour, .article, .role, .tl .box, .media { transition: background-color .55s ease, color .55s ease, border-color .55s ease, transform .5s ease, box-shadow .55s ease; }
+.guide.is-active { background: var(--night); color: var(--white); transform: translateY(-8px); box-shadow: 0 34px 60px -30px rgba(12,26,20,.6); }
+.guide.is-active p { color: var(--on-night-soft); }
+.guide.is-active .icon { background: var(--gold); color: var(--night); transform: rotate(-10deg) scale(1.08); }
+.guide p, .stat span, .honour p, .article h3, .article .meta, .tl p, .media p { transition: color .55s ease; }
+.stat.is-active { background: var(--gold); border-bottom-color: var(--night); transform: translateY(-6px); }
+.stat.is-active b { color: var(--night); }
+.stat.is-active span { color: #3b2c06; }
+.role.is-active { background: var(--gold); border-color: var(--gold); transform: translateX(8px); }
+.role.is-active h3 { color: var(--night); }
+.role.is-active p { color: #3b2c06; }
+.role.is-active .icon { background: var(--night); color: var(--gold); }
+.role .icon, .guide .icon { transition: background-color .55s ease, color .55s ease, transform .55s ease; }
+.honour.is-active { background: var(--gold); border-color: var(--gold); transform: translateY(-8px); }
+.honour.is-active p, .honour.is-active strong { color: var(--night); }
+.honour.is-active .tag { background: var(--night); color: var(--gold); }
+.article.is-active { background: var(--night); color: var(--white); border-top-color: var(--gold); transform: translateY(-6px); }
+.article.is-active .meta { color: var(--on-night-soft); }
+.article.is-active .more { color: var(--gold); }
+.tl li.is-active .box { background: var(--gold); transform: translateX(10px); }
+.tl li.is-active .box p { color: #3b2c06; }
+.tl li.is-active::before { background: var(--gold); border-color: var(--night); transform: scale(1.35); }
+.tl li::before { transition: transform .4s ease, background-color .4s ease; }
+.tl li.key.is-active .box { background: var(--night); }
+.tl li.key.is-active .box p { color: var(--on-night-soft); }
+.tl::after { content: ""; position: absolute; left: 92px; top: 8px; width: 3px; border-radius: 3px; background: var(--night); height: calc((100% - 16px) * var(--tp, 0)); }
+@media (max-width: 560px) { .tl::after { left: 8px; } }
+
+/* page background turns deep green while the Médias section is centred */
+body { transition: background-color .8s ease; }
+body.deep { background: #0a1611; }
+body.deep #medias .center-head h2, body.deep #medias .center-head p { color: var(--white); }
+body.deep #medias .center-head p { color: var(--on-night-soft); }
+#medias .center-head h2, #medias .center-head p { transition: color .8s ease; }
+.media.is-active { transform: translateY(-10px) rotate(-1deg); box-shadow: 0 40px 70px -30px rgba(0,0,0,.7); }
+
+/* scroll-driven word band */
+.band { overflow: hidden; padding-block: 34px; }
+.band-row { display: flex; gap: 40px; width: max-content; will-change: transform; font-weight: 800; font-size: clamp(2.4rem, 1.6rem + 4vw, 5.2rem); line-height: 1.1; letter-spacing: -.02em; text-transform: uppercase; white-space: nowrap; }
+.band-row span { display: inline-flex; align-items: center; gap: 40px; }
+.band-row span::after { content: ""; width: .35em; height: .35em; border-radius: 50%; background: var(--gold); }
+.band-row.outline { color: transparent; -webkit-text-stroke: 2px var(--leaf); }
+.band-row.solid { color: var(--night); }
+.band-row .hl { color: var(--gold-2); -webkit-text-stroke: 0; }
+
+/* 3D tilt on pointer devices */
+@media (hover: hover) { .tilt { transform-style: preserve-3d; will-change: transform; } }
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal.pre, .js .split.pre .w { opacity: 1 !important; transform: none !important; }
+  .band-row { transform: none !important; }
+}
+
+/* ---------- animations ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .hero .anim { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+  .hero .anim:nth-child(2) { animation-delay: .12s; }
+  .hero .anim:nth-child(3) { animation-delay: .24s; }
+  .hero .anim:nth-child(4) { animation-delay: .36s; }
+  @keyframes rise { from { opacity: .15; transform: translateY(34px); } to { opacity: 1; transform: none; } }
+  @keyframes pop { from { opacity: .2; transform: scale(.92) translateY(30px); } to { opacity: 1; transform: none; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-bg img { animation: none !important; }
+}
+</style>
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#e09e12" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3v6a5 5 0 0 0 10 0V3M6 3H4m2 0h0m10 0h2M11 14v2a5 5 0 0 0 10 0v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="21" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><path d="M4 21V5l8-3v19m0 0h8V9l-8-3M8 9h0m0 4h0m0 4h0m8-4h0m0 4h0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5v19M5.3 5.3c3 2.6 3 10.8 0 13.4m13.4-13.4c-3 2.6-3 10.8 0 13.4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9.2-9.3C1.5 7 4 4 7.2 4 9.4 4 11 5.4 12 7c1-1.6 2.6-3 4.8-3C20 4 22.5 7 21.2 10.7 19.5 15.4 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 11h3l1.2-2.2L13 13l1.2-2H17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-woman" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 21c.6-4.2 3.4-7 7-7s6.4 2.8 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0V4Zm0 2H4v1a3 3 0 0 0 3 3m10-4h3v1a3 3 0 0 1-3 3M12 14v4m-4 3h8m-6-3h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2.2V16c2 2 10 2 12 0v-4.8M22 9v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v9m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8h3.3Z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></symbol>
+    <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3c.4 2.1 1.7 3.6 3.9 3.8v3.1c-1.4.1-2.7-.3-3.9-1.1v6.3c0 3.6-2.9 6-6 5.9-3.4-.1-5.8-2.8-5.6-6.1.2-3.1 2.9-5.5 6.2-5.3v3.2c-.4-.1-.8-.2-1.2-.1-1.3.2-2.2 1.3-2.1 2.6.1 1.3 1.2 2.3 2.6 2.2 1.3-.1 2.2-1.1 2.2-2.5V3h3.9Z"/></symbol>
+  <symbol id="i-like" viewBox="0 0 24 24"><path fill="currentColor" d="M2 10h4v11H2zM8 21h9.3a2 2 0 0 0 2-1.6l1.6-7.4A2 2 0 0 0 19 9.6h-5.2l.8-3.9a1.7 1.7 0 0 0-3-1.4L8 9.2V21Z"/></symbol>
+  <symbol id="i-comment" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M13 5v4C6 9 3 14 3 19c2-3 5-4.5 10-4.5V19l8-7-8-7Z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m3 7 9 7 9-7"/></symbol>
+</svg>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#accueil" aria-label="Dr Djamila Ferdjani, accueil">
+      
+      <span class="logo-text"><b>Dr Djamila</b><span>Ferdjani</span><small>Médecin · Entrepreneuse</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Menu principal">
+      <a href="#accueil">Accueil</a>
+      <a href="#biographie">Biographie</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#distinctions">Distinctions</a>
+      <a href="#publications">Publications</a>
+      <a href="#medias">Médias</a>
+      <a href="#presse">Presse</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="accueil">
+    <div class="hero-bg" aria-hidden="true"><img src="media/portrait_large.jpg" alt="" width="1448" height="1086"></div>
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow anim">Dr Djamila Ferdjani</p>
+        <h1 class="anim">Médecin, entrepreneuse et <span class="gold">pionnière du sport</span> au Niger</h1>
+        <p class="lead anim">Médecin et militante philanthrope nigérienne, engagée pour la santé des enfants, des femmes et des plus démunis. En 2008, elle devient présidente de la Fédération nigérienne de basketball : une première pour une femme au Niger.</p>
+        <div class="actions anim">
+          <a class="btn btn-gold" href="#medias">Ses réflexions <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline" href="#biographie">Biographie <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="intro">
+      <article class="card video-card">
+        <video controls preload="none" playsinline poster="media/piege-paraitre-poster.jpg" aria-label="Vidéo Le piège du paraître"><source src="media/piege-paraitre.mp4" type="video/mp4"></video>
+        <div>
+          <p class="eyebrow" style="color:var(--gold-2)">Dernière réflexion</p>
+          <h3 style="margin-top:8px">Le piège du paraître</h3>
+          <p>Ce que les réseaux sociaux montrent de la réussite des autres, et tout ce qu'ils cachent : un message aux jeunes pour avancer à son rythme.</p>
+          <a class="btn btn-dark" href="#medias">Toutes ses vidéos <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="card causes">
+        <h3>Des causes qui lui tiennent à cœur</h3>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>La santé des enfants, des femmes et des démunis</li>
+          <li><svg><use href="#i-check"/></svg>La scolarisation des filles et la promotion de la femme</li>
+          <li><svg><use href="#i-check"/></svg>Le sport et l'insertion des jeunes</li>
+        </ul>
+      </article>
+      <article class="card message">
+        <h3>Son message à la jeunesse…</h3>
+        <p>« Avancez à votre rythme, car pendant que d'autres sont à leur saison 5, vous n'êtes peut-être qu'à votre saison 1, mais qui vous dit que votre saison 4 à vous, quand elle arrivera, ne sera pas de loin meilleure que la saison 7 des autres ? »</p>
+        <p class="sig">Dr Djamila Ferdjani</p>
+      </article>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="dark who reveal">
+        <div>
+          <p class="eyebrow">Qui est-elle ?</p>
+          <h2>Une femme à multiples casquettes</h2>
+          <div class="txt" style="margin-top:24px">
+            <p>Médecin, entrepreneuse, dirigeante sportive, le <strong>Dr Djamila Ferdjani</strong> est une femme à multiples casquettes.</p>
+            <p>Née le 3 février 1962 à Aoulef, en Algérie, elle compte parmi les <strong>premières femmes nigériennes médecin et entrepreneure</strong>.</p>
+            <p>Elle est connue aux niveaux national et régional pour son action dans trois domaines : la <strong>santé</strong>, en particulier celle des enfants, des femmes et des démunis ; le <strong>sport</strong> ; et le <strong>militantisme social</strong>.</p>
+          </div>
+        </div>
+        <div class="roles">
+          <div class="role reveal" data-active><span class="icon"><svg><use href="#i-steth"/></svg></span><div><h3>Médecin</h3><p>Docteur en médecine en 1989, spécialisée en médecine aéronautique et en économie de la santé.</p></div></div>
+          <div class="role reveal" data-active><span class="icon"><svg><use href="#i-build"/></svg></span><div><h3>Entrepreneuse</h3><p>Fondatrice de la polyclinique ProSante, de l'ONG Med.com et du site médical Med.Africa.</p></div></div>
+          <div class="role reveal" data-active><span class="icon"><svg><use href="#i-ball"/></svg></span><div><h3>Dirigeante sportive</h3><p>Présidente de la Fédération nigérienne de basketball en 2008.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat reveal" data-active><b data-count="1989">1989</b><span>Doctorat en médecine, prix d'excellence</span></div>
+      <div class="stat reveal" data-active><b data-count="12">12</b><span>années à la tête de la polyclinique ProSante</span></div>
+      <div class="stat reveal" data-active><b data-count="2008">2008</b><span>Élue présidente de la Fédération de basketball</span></div>
+      <div class="stat reveal" data-active><b data-count="100">100</b><span>Africaines les plus influentes, Avance Media 2021</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="center-head">
+        <h2>Ce qui guide son parcours</h2>
+        <p>Les trois domaines dans lesquels son action est reconnue, au Niger et dans la région, au service de la santé, de l'équité sociale et du panafricanisme.</p>
+      </div>
+      <div class="guides">
+        <article class="card guide reveal tilt" data-active><span class="icon"><svg><use href="#i-heart"/></svg></span><h3>La santé</h3><p>Celle des enfants, des femmes et des démunis : de la polyclinique ProSante à l'ONG Med.com, jusqu'à la vaccination bénévole des enfants de la rue.</p></article>
+        <article class="card guide reveal tilt" data-active><span class="icon"><svg><use href="#i-woman"/></svg></span><h3>Le militantisme social</h3><p>Commentatrice active sur Twitter et Facebook, elle informe et mobilise la jeunesse africaine pour un mouvement panafricain, solidaire, volontaire et égalitaire.</p></article>
+        <article class="card guide reveal tilt" data-active><span class="icon"><svg><use href="#i-trophy"/></svg></span><h3>Le sport</h3><p>Première femme présidente d'une fédération nationale de sport au Niger, elle fait partie du cercle très fermé des femmes ayant occupé ce poste.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap" id="biographie">
+    <div class="dark bio">
+      <div class="center-head">
+        <span class="pill-title">Biographie <svg width="20" height="20"><use href="#i-down"/></svg></span>
+        <h2 style="color:var(--white)">Qui est Docteur Djamila Ferdjani ?</h2>
+      </div>
+      <div class="bio-body">
+        <img class="bio-photo reveal" src="media/portrait2.jpg" alt="Dr Djamila Ferdjani en tenue traditionnelle bordeaux et foulard blanc" width="469" height="518" loading="lazy">
+        <p><strong>Djamila Ferdjani, née le 3 février 1962 à Aoulef en Algérie, est un médecin et une militante philanthrope nigérienne.</strong> Elle est connue aux niveaux national et régional pour son action dans trois domaines principaux : la santé, en particulier celle des enfants, des femmes et des démunis ; le sport ; et le militantisme social.</p>
+        <p>Elle compte parmi les premières femmes nigériennes médecin et entrepreneure. En plus de son engagement dans la santé et le social, elle est aussi très impliquée dans le domaine sportif. En 2008, elle devient Présidente de la Fédération nigérienne de basketball. Une première pour une femme dans le milieu sportif au Niger.</p>
+        <p>Médecin, entrepreneuse, dirigeante sportive, Djamila Ferdjani est une femme à multiples casquettes. Depuis des années, elle milite aussi en faveur de la promotion de la santé des populations démunies et de l'autonomisation de la femme.</p>
+        <h3>Origine, enfance et famille</h3>
+        <p>Djamila Ferdjani est née le 3 février 1962 en Algérie, à <strong>Aoulef</strong>, village situé à 1 400 kilomètres au sud d'Alger, aux portes du Niger et du Mali. Engagée dans la résistance face aux forces coloniales françaises pendant la guerre d'Algérie, sa famille émigre d'abord à <strong>Gao</strong>, au Mali, où elle passe les deux premières années de sa vie. À partir de 1964, ses parents s'installent au Niger, d'abord à <strong>Téra</strong>, village situé à 170 kilomètres à l'ouest de Niamey, puis dans la capitale à partir de 1967.</p>
+        <p>Deuxième enfant d'une fratrie de neuf garçons et de six filles, elle est élevée dans une famille musulmane pratiquante, polygame et multiculturelle : les deux épouses de son père sont respectivement algérienne et malienne.</p>
+        <p>Le secteur d'activité familial traditionnel est le commerce. Enfant, Djamila est plutôt encouragée à devenir elle aussi mère de famille et femme au foyer. Mais elle souhaite <strong>obtenir son indépendance financière et aider les autres</strong>. Curieuse, elle décide de poursuivre des études.</p>
+        <blockquote class="bio-quote">« J'ai dû évoluer pas à pas, lutter tous les jours pour essayer d'être parmi les meilleurs élèves, à chaque niveau d'étude, pour que mes parents n'aient rien à dire et me laissent continuer vers l'étape suivante. »</blockquote>
+        <h3>Scolarité et études</h3>
+        <p>Elle commence sa scolarité à Niamey, au <strong>lycée français La Fontaine</strong>, lorsque sa famille s'installe dans la capitale. Après l'obtention de son baccalauréat en 1981, elle entame ses études de médecine à la Faculté des sciences de la santé de Niamey. À l'âge de 19 ans, durant sa première année d'études, elle se marie avec un Nigérien, avec lequel elle aura cinq enfants.</p>
+        <p>En 1989, elle obtient son <strong>doctorat en médecine avec un prix d'excellence et les félicitations du jury</strong>. Sa thèse porte sur le diagnostic et la prise en charge des enfants nés avec des malformations cardiaques, plus précisément des enfants acheminés sur Genève et opérés par l'ONG suisse Terre des Hommes.</p>
+        <p>En 2002, après douze années de pratique médicale clinique au Niger, elle reprend des études de spécialisation en <strong>médecine aéronautique</strong> à l'Université Paris-Descartes, et obtient également un diplôme universitaire en <strong>économie de la santé</strong> à la Faculté de médecine de Paris.</p>
+        <h3>Carrière : médecin et entrepreneure</h3>
+        <p>Les différents postes qu'elle a occupés s'articulent tous autour des trois grandes causes qu'elle promeut : <strong>la santé, l'équité sociale</strong> (notamment la condition des femmes et des jeunes) <strong>et le panafricanisme</strong>.</p>
+        <p>Trois ans après son diplôme, elle décide d'entreprendre et fonde la <strong>polyclinique ProSante</strong> à Niamey, dont elle est la Présidente Directrice Générale de 1992 à 2004. En parallèle, elle est aussi représentante Niger de Laborex Côte d'Ivoire, un laboratoire pharmaceutique, de 1994 à 2000. Elle est également membre du <strong>comité exécutif de la Fondation Orange Niger</strong>.</p>
+        
+        <h3>Militantisme et philanthropie</h3>
+        <p>Ayant constaté l'ampleur des besoins de santé au Niger, notamment pour les populations démunies, ainsi que le décalage entre son rôle de Directrice d'une clinique privée et les besoins du public, elle décide de quitter son poste de PDG de la polyclinique ProSante en 2004. Elle devient consultante en politique de santé pour différentes organisations nationales et internationales, et peut ainsi s'investir personnellement pour des causes qui lui sont chères : <strong>la scolarisation des filles, l'insertion et l'émergence des jeunes, et la promotion de la femme en Afrique</strong>.</p>
+        <p>En 2005, elle devient <strong>consultante pour la Banque islamique de développement</strong>. Pendant 7 ans, elle accompagne l'institution pour les études techniques des projets santé. Elle étend également son engagement sur le continent : de 2004 à 2015, elle participe à la gestion et la mise en œuvre de programmes de développement de la santé, du sport et de l'insertion des jeunes en Afrique. En 2004, elle participe aussi à la fondation du Forum Africain de Ouagadougou pour le développement de l'Afrique.</p>
+        <p>En 2018, elle crée l'<strong>ONG Med.com</strong> avec pour ambition de promouvoir la santé des populations démunies et d'appuyer l'autonomisation des femmes. Elle fonde également le site médical <strong>Med.Africa</strong>, qui offre des conseils et préconsultations en ligne.</p>
+        <p>C'est dans ce cadre qu'elle a initié et en partie financé sur ses fonds propres plusieurs actions, dont le <strong>programme de vaccination bénévole des Enfants de la Rue au Niger</strong>, très actif en 2015 pendant l'épidémie de méningite. Pour mener à bien cette campagne, elle a facilité l'organisation de levées de fonds auprès de la diaspora nigérienne en France, soulignant l'importance de la solidarité panafricaine, en Afrique comme dans la diaspora.</p>
+        <p>Elle contribue aussi à des programmes de <strong>formation et d'insertion des jeunes non diplômés et des femmes au foyer</strong>, dans l'immobilier, le bâtiment et la restauration. Son quotidien est placé sous le signe de l'action solidaire : entraide sociale, soutien aux démunis, soins de santé bénévoles, conseils et orientation des jeunes, appui à l'émergence des femmes et des jeunes au Niger, au Sahel et dans le reste du continent.</p>
+        <h3>Leadership dans le sport</h3>
+        <p>Toutes ses expériences en matière de santé publique, d'économie de la santé et de développement au Niger et en Afrique la propulseront dans le milieu du sport. En 2005, elle est nommée <strong>Directrice du village olympique des Jeux de la Francophonie</strong> disputés à Niamey.</p>
+        <p>En 2008, elle devient <strong>présidente de la Fédération nigérienne de Basketball</strong>, devenant ainsi la première femme nigérienne à diriger une fédération nationale.</p>
+        <p>Au regard de son expérience dans les institutions financières, elle est choisie en 2012 pour diriger le comité de mobilisation de fonds pour l'équipe nationale nigérienne de football, en vue de sa première participation à la CAN. Plus récemment, de 2015 à 2018, elle a été nommée Experte du Comité international des Jeux de la Francophonie tenus à Abidjan en 2017.</p>
+        <p>Elle a également été chargée de mission pour les <strong>Jeux de la Communauté des États sahélo-sahariens</strong>. Enfin, elle est devenue membre du bureau du <strong>think tank panafricain IPODE</strong> (Sénégal), pour contribuer à l'évolution et au développement conceptuel du continent africain au sein d'un groupe de personnalités variées.</p>
+        <h3>Mobilisation des jeunes et changement sociétal</h3>
+        <p>Commentatrice et militante sociale, elle fait partie des utilisatrices africaines les plus actives sur les réseaux sociaux. Entourée de jeunes au quotidien, elle a pris note ces dernières années de l'importance croissante de ces outils en Afrique. C'est dans un esprit <strong>panafricaniste et pédagogue</strong> qu'elle a décidé d'utiliser <strong>Twitter et Facebook</strong> pour sensibiliser la jeunesse africaine en particulier, et la société africaine en général.</p>
+        <p>Elle plaide régulièrement pour une <strong>émergence économique, sociale et culturelle de l'Afrique</strong>, basée sur une jeunesse informée, égalitaire, tolérante, sociale et volontaire. Elle communique sur les questions de développement, de santé, d'autonomie, d'humanisme, de solidarité, de justice, de défense des droits de l'Homme et de paix.</p>
+        <p>Son objectif : faciliter et promouvoir le changement sociétal et l'émergence d'un <strong>mouvement panafricain, solidaire, volontaire et égalitaire</strong>.</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="parcours">
+    <div class="wrap">
+      <div class="center-head">
+        <p class="eyebrow" style="color:var(--gold-2)">Repères</p>
+        <h2>Les grandes étapes</h2>
+      </div>
+      <ol class="tl">
+        <li class="reveal" data-active><div class="yr">1962</div><div class="box"><h3>Naissance à Aoulef, en Algérie</h3><p>Le 3 février. Sa famille émigre ensuite à Gao, au Mali.</p></div></li>
+        <li class="reveal" data-active><div class="yr">1964</div><div class="box"><h3>Arrivée au Niger</h3><p>À Téra, puis à Niamey à partir de 1967, où elle étudie au lycée français La Fontaine.</p></div></li>
+        <li class="reveal" data-active><div class="yr">1981</div><div class="box"><h3>Baccalauréat et études de médecine</h3><p>Faculté des sciences de la santé de Niamey.</p></div></li>
+        <li class="reveal" data-active><div class="yr">1989</div><div class="box"><h3>Doctorat en médecine</h3><p>Prix d'excellence et félicitations du jury, pour une thèse sur les enfants opérés à Genève par Terre des Hommes.</p></div></li>
+        <li class="reveal" data-active><div class="yr">1992</div><div class="box"><h3>Fondation de la polyclinique ProSante</h3><p>Présidente Directrice Générale jusqu'en 2004.</p></div></li>
+        <li class="reveal" data-active><div class="yr">2002</div><div class="box"><h3>Spécialisation à Paris</h3><p>Médecine aéronautique, puis économie de la santé.</p></div></li>
+        <li class="reveal" data-active><div class="yr">2005</div><div class="box"><h3>Banque islamique de développement</h3><p>Consultante pendant 7 ans. Directrice du village olympique des Jeux de la Francophonie.</p></div></li>
+        <li class="reveal key" data-active><div class="yr">2008</div><div class="box"><h3>Présidente de la Fédération nigérienne de basketball</h3><p>Première femme nigérienne à diriger une fédération nationale.</p></div></li>
+        <li class="reveal" data-active><div class="yr">2012</div><div class="box"><h3>Comité de mobilisation de fonds</h3><p>Pour l'équipe nationale de football et sa première participation à la CAN.</p></div></li>
+        <li class="reveal" data-active><div class="yr">2015</div><div class="box"><h3>Vaccination des enfants de la rue</h3><p>Pendant l'épidémie de méningite. Experte des Jeux de la Francophonie jusqu'en 2018.</p></div></li>
+        <li class="reveal" data-active><div class="yr">2018</div><div class="box"><h3>ONG Med.com et Med.Africa</h3><p>Santé des populations démunies et autonomisation des femmes.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="wrap" id="distinctions">
+    <div class="dark bio">
+      <div class="center-head">
+        <p class="eyebrow">Distinctions</p>
+        <h2 style="color:var(--white)">Une influence reconnue</h2>
+        <p>En raison de ses différents engagements, son parcours a été salué au Niger et sur le continent.</p>
+      </div>
+      <div class="honours">
+        <div class="honour reveal" data-active><span class="tag">2012</span><p>Classée parmi les <strong>100 femmes leaders du Niger</strong> par le Fonds des Nations Unies pour la population (FNUAP).</p></div>
+        <div class="honour reveal" data-active><span class="tag">2012</span><p>Élue <strong>« Femme nigérienne de l'année »</strong> par le quotidien nigérien TamTam Info.</p></div>
+        <div class="honour reveal" data-active><span class="tag">2021</span><p>Classée parmi les <strong>100 Africaines les plus influentes</strong> par Avance Media.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="publications">
+    <div class="wrap">
+      <div class="center-head">
+        <span class="pill-title" style="background:var(--gold)">Publications <svg width="20" height="20"><use href="#i-down"/></svg></span>
+        <h2>Sur ses réseaux</h2>
+        <p>Ses prises de parole récentes sur Facebook et X : santé publique, réussite, leadership et humanité.</p>
+      </div>
+      <div class="posts">
+        <article class="post reveal" data-active>
+          <header class="post-head">
+            <img class="avatar" src="media/avatar.jpg" alt="" width="120" height="120">
+            <div class="who-line"><b>Djamila Ferdjani <svg class="verified" viewBox="0 0 24 24" aria-label="compte vérifié"><path fill="#1d9bf0" d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path d="m8 12.3 2.6 2.6L16.2 9.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Novembre 2026 · <svg class="net"><use href="#i-fb"/></svg> Facebook</small></div>
+          </header>
+          <img class="post-img" src="media/pub_integrite.jpg" alt="Visuel : C&#x27;est juste une hallucination, le vrai champion c&#x27;est toi" loading="lazy" width="864" height="1080"><div class="post-stats"><span><svg><use href="#i-like"/></svg>316</span><span><svg><use href="#i-comment"/></svg>27</span><span><svg><use href="#i-share"/></svg>341</span></div>
+          <a class="post-link" href="https://www.facebook.com/share/1THFYWmUqL/" target="_blank" rel="noopener">Voir sur Facebook <svg><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="post reveal" data-active>
+          <header class="post-head">
+            <img class="avatar" src="media/avatar.jpg" alt="" width="120" height="120">
+            <div class="who-line"><b>Djamila Ferdjani <svg class="verified" viewBox="0 0 24 24" aria-label="compte vérifié"><path fill="#1d9bf0" d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path d="m8 12.3 2.6 2.6L16.2 9.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>5 novembre 2026 · <svg class="net"><use href="#i-fb"/></svg> Facebook</small></div>
+          </header>
+          <img class="post-img" src="media/pub_chef.jpg" alt="Visuel : Être chef" loading="lazy" width="864" height="1080"><div class="post-stats"><span><svg><use href="#i-like"/></svg>262</span><span><svg><use href="#i-comment"/></svg>25</span><span><svg><use href="#i-share"/></svg>434</span></div>
+          <a class="post-link" href="https://www.facebook.com/share/1THFYWmUqL/" target="_blank" rel="noopener">Voir sur Facebook <svg><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="post reveal" data-active>
+          <header class="post-head">
+            <img class="avatar" src="media/avatar.jpg" alt="" width="120" height="120">
+            <div class="who-line"><b>Djamila Ferdjani <svg class="verified" viewBox="0 0 24 24" aria-label="compte vérifié"><path fill="#1d9bf0" d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path d="m8 12.3 2.6 2.6L16.2 9.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>6 octobre 2026 · <svg class="net"><use href="#i-fb"/></svg> Facebook</small></div>
+          </header>
+          <div class="post-text clamp"><p>Le piège des campagnes comme Octobre Rose !!</p><p>Un dépistage massif pour le cancer du sein sans avoir assuré les infrastructures de traitement derrière est généralement une aberration, et peut-être parfois nuisible.</p><p>Il est plus pertinent et plus logique de ne dépister que si au bout on sait qu&#x27;un traitement efficace et accessible existe. Sinon, on fabrique des diagnostics sans issue : angoisse, dépenses catastrophiques pour les familles qui cherchent des soins à l&#x27;étranger ou dans le privé, et surtout perte de confiance envers le système de santé. On mobilise de grosses ressources en personnel, budget, attention politique, pour un geste visible mais sans effet sur la mortalité. Des ressources qu&#x27;on pouvait plutôt utiliser pour construire des centres anti-cancéreux à la pointe du progrès, inclusifs et abordables.</p><p>Mieux vaut viser le diagnostic précoce que le dépistage de masse, sensibiliser les femmes aux signes d&#x27;alerte, former les agents de santé communautaire à l&#x27;examen clinique, et surtout construire le circuit de référence (anapath, chirurgie, accès aux traitements de base comme l&#x27;hormonothérapie). Passer d&#x27;une détection en stade 4 à un stade 2 change déjà beaucoup pour la guérison, même avec des moyens limités.</p><p>Il vaut mieux assurer le parcours de soins avant d&#x27;élargir l&#x27;entonnoir, et ne lancer un dépistage massif que là où chaque cas détecté peut être réellement et globalement pris en charge, quels que soient les moyens de la patiente.</p></div><button class="more-btn" type="button" aria-expanded="false">Voir plus</button>
+          <a class="post-link" href="https://www.facebook.com/share/1THFYWmUqL/" target="_blank" rel="noopener">Voir sur Facebook <svg><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="post reveal" data-active>
+          <header class="post-head">
+            <img class="avatar" src="media/avatar.jpg" alt="" width="120" height="120">
+            <div class="who-line"><b>Djamila Ferdjani <svg class="verified" viewBox="0 0 24 24" aria-label="compte vérifié"><path fill="#1d9bf0" d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path d="m8 12.3 2.6 2.6L16.2 9.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>18 septembre 2026 · <svg class="net"><use href="#i-fb"/></svg> Facebook</small></div>
+          </header>
+          <div class="post-text clamp"><p>Il y a réussite et réussite.</p><p>Il y a la réussite-stérilité, celle qui n&#x27;engendre aucune réussite d&#x27;autrui.</p><p>Il y a la réussite-prison, celle où l&#x27;on s&#x27;éloigne des autres, où l&#x27;on devient inaccessible et totalement fermé sur soi.</p><p>Il y a la réussite-dévoilement où notre vraie mauvaise nature est mise à nu.</p><p>Il y a la réussite-tyrannie où l&#x27;on va s&#x27;engager dans la dictature, l&#x27;insensibilité, la condescendance et parfois l&#x27;esclavagisme.</p><p>La seule réussite qui mérite d&#x27;être ovationnée c&#x27;est celle qui rend la personne bienveillante, tirant les autres vers le haut et s&#x27;appuyant sur ce pouvoir ou cette richesse pour rendre le monde meilleur, surtout envers les faibles, les démunis, les souffrants, les opprimés…</p></div><button class="more-btn" type="button" aria-expanded="false">Voir plus</button><div class="post-stats"><span><svg><use href="#i-like"/></svg>176</span><span><svg><use href="#i-comment"/></svg>20</span><span><svg><use href="#i-share"/></svg>20</span></div>
+          <a class="post-link" href="https://www.facebook.com/share/1THFYWmUqL/" target="_blank" rel="noopener">Voir sur Facebook <svg><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="post reveal" data-active>
+          <header class="post-head">
+            <img class="avatar" src="media/avatar.jpg" alt="" width="120" height="120">
+            <div class="who-line"><b>Djamila Ferdjani <svg class="verified" viewBox="0 0 24 24" aria-label="compte vérifié"><path fill="#1d9bf0" d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path d="m8 12.3 2.6 2.6L16.2 9.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small><span class="handle">@DjamilaFerdjani</span>2 juillet · <svg class="net"><use href="#i-x"/></svg> X</small></div>
+          </header>
+          <div class="post-text"><p>Pour le futur de l&#x27;Humanité,</p><p>nous ne devons jamais cesser de ressentir l&#x27;indignation devant l&#x27;injustice,</p><p>la douleur devant la mort,</p><p>la compassion devant la souffrance, la colère devant la violence.</p><p>Ne banalisons pas le malheur d&#x27;autrui. Ce qui concerne un parmi nous doit nous toucher tous.</p><p>Ne détruisons pas ce qui nous différencie de la machine… notre âme.</p></div>
+          <a class="post-link" href="https://x.com/DjamilaFerdjani" target="_blank" rel="noopener">Voir sur X <svg><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+      <div class="posts-cta">
+        <a class="btn btn-dark" href="https://www.facebook.com/share/1THFYWmUqL/" target="_blank" rel="noopener">Suivre sur Facebook <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-white" style="box-shadow:inset 0 0 0 2px var(--night)" href="https://x.com/DjamilaFerdjani" target="_blank" rel="noopener">Suivre sur X <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="band-row outline" data-speed="-0.35"><span>Santé</span><span class="hl">Sport</span><span>Militantisme</span><span>Panafricanisme</span><span>Santé</span><span class="hl">Sport</span><span>Militantisme</span><span>Panafricanisme</span></div>
+    <div class="band-row solid" data-speed="0.35" style="margin-top:10px"><span>Femmes</span><span>Jeunesse</span><span class="hl">Solidarité</span><span>Niger</span><span>Afrique</span><span>Femmes</span><span>Jeunesse</span><span class="hl">Solidarité</span><span>Niger</span><span>Afrique</span></div>
+  </div>
+
+  <section id="medias">
+    <div class="wrap">
+      <div class="center-head">
+        <h2>Médias</h2>
+        <p>Ses messages aux aînés et aux jeunes, en vidéo et en images : des paroles d'expérience pour encourager, guider et transmettre.</p>
+      </div>
+      <div class="medias">
+        <article class="card media reveal tilt" data-active><video controls preload="none" playsinline poster="media/poids-des-mots-poster.jpg" aria-label="Vidéo Le poids des mots"><source src="media/poids-des-mots.mp4" type="video/mp4"></video><h3>Le poids des mots</h3><p>Encourager ou décourager : ce que nos paroles font à ceux qui débutent.</p></article>
+        <article class="card media reveal tilt" data-active><video controls preload="none" playsinline poster="media/mirage-reussite-poster.jpg" aria-label="Vidéo Le mirage de la réussite"><source src="media/mirage-reussite.mp4" type="video/mp4"></video><h3>Le mirage de la réussite</h3><p>Avancer à son rythme plutôt que comparer son début à l'aboutissement des autres.</p></article>
+        <article class="card media reveal tilt" data-active><video controls preload="none" playsinline poster="media/piege-paraitre-poster.jpg" aria-label="Vidéo Le piège du paraître"><source src="media/piege-paraitre.mp4" type="video/mp4"></video><h3>Le piège du paraître</h3><p>Ce que les réseaux sociaux montrent, et tout ce qu'ils cachent.</p></article>
+      </div>
+      <div class="card gallery reveal">
+        <div class="txt">
+          <p class="eyebrow" style="color:var(--gold-2)">Publication en images</p>
+          <h3>Le piège du paraître</h3>
+          <p>Faites défiler les cinq images de la publication.</p>
+          <blockquote>Tout ce que l'on bâtit en bâclant, en brûlant les étapes, en contournant les règles et en se pressant, se détruit facilement et porte rarement les fruits escomptés.</blockquote>
+        </div>
+        <div class="strip" tabindex="0" aria-label="Images de la publication Le piège du paraître">
+          <img src="media/piege_1.jpg" alt="Couverture : Le piège du paraître" loading="lazy" width="864" height="1080">
+          <img src="media/piege_2.jpg" alt="Texte, partie 1" loading="lazy" width="864" height="1080">
+          <img src="media/piege_3.jpg" alt="Texte, partie 2" loading="lazy" width="864" height="1080">
+          <img src="media/piege_4.jpg" alt="Texte, partie 3" loading="lazy" width="864" height="1080">
+          <img src="media/piege_5.jpg" alt="Conclusion signée Dr Djamila Ferdjani" loading="lazy" width="864" height="1080">
+        </div>
+      </div>
+      <div class="card quote-card reveal">
+        <blockquote>Même si nous atteignons le sommet de la connaissance ou de la richesse, sans <mark>respect</mark> ni <mark>compassion</mark> pour autrui, notre existence n'est pas digne d'un être humain.</blockquote>
+        <img src="media/citation.jpg" alt="Citation sur le respect et la compassion" loading="lazy" width="864" height="1080">
+      </div>
+    </div>
+  </section>
+
+  <section id="presse">
+    <div class="wrap">
+      <div class="center-head">
+        <span class="pill-title" style="background:var(--gold)">Dans la presse <svg width="20" height="20"><use href="#i-down"/></svg></span>
+        <h2>Ils parlent d'elle</h2>
+        <p>Entretiens, portraits et articles consacrés à son parcours et à ses engagements.</p>
+      </div>
+      <div class="press">
+        <a class="card article reveal" data-active href="https://inesiniger.org/entretien-avec-dr-djamila-ferdjani-il-faut-donner-a-nos-enfants-un-equilibre-de-vie-une-confiance-en-soi-une-estime-de-soi/" target="_blank" rel="noopener"><span class="meta"><span class="tag">Entretien</span>Inesi Niger · mai 2020</span><h3>Entretien : il faut « donner à nos enfants un équilibre de vie, une confiance en soi, une estime de soi »</h3><span class="more">Lire l'article <svg><use href="#i-arrow"/></svg></span></a>
+        <a class="card article reveal" data-active href="https://africawomenexperts.com/lng/fr/2021/12/niger-djamila-ferdjani-medecin-et-activiste-pour-la-sante-publique/" target="_blank" rel="noopener"><span class="meta"><span class="tag">Portrait</span>Africa Women Experts · déc. 2021</span><h3>Niger : Djamila Ferdjani, médecin et activiste pour la santé publique</h3><span class="more">Lire l'article <svg><use href="#i-arrow"/></svg></span></a>
+        <a class="card article reveal" data-active href="https://ofemmagazine.com/2020/08/05/dr-djamila-ferdjani-la-femme-aux-multiples-casquettes/" target="_blank" rel="noopener"><span class="meta"><span class="tag">Portrait</span>O'Fem Magazine · août 2020</span><h3>Dr Djamila Ferdjani, la femme aux multiples casquettes</h3><span class="more">Lire l'article <svg><use href="#i-arrow"/></svg></span></a>
+        <a class="card article reveal" data-active href="http://www.tamtaminfo.com/la-femme-de-lannee-2012-dr-djamila-ferdjani/" target="_blank" rel="noopener"><span class="meta"><span class="tag">Distinction</span>TamTam Info · janv. 2013</span><h3>La Femme de l'année 2012 : Dr Djamila Ferdjani</h3><span class="more">Lire l'article <svg><use href="#i-arrow"/></svg></span></a>
+        <a class="card article reveal" data-active href="https://www.nigerdiaspora.net/index.php/idees-opinions-archives/item/62952-le-pari-gagn%C3%A9-de-lady-djamila-ferdjani-pr%C3%A9sidenteducomit%C3%A9demobilisationdefond-en-faveur-du-mena" target="_blank" rel="noopener"><span class="meta"><span class="tag">Sport</span>Niger Diaspora · janv. 2012</span><h3>Le pari gagné de Lady Djamila Ferdjani, présidente du comité de mobilisation de fonds en faveur du Mena</h3><span class="more">Lire l'article <svg><use href="#i-arrow"/></svg></span></a>
+        <a class="card article reveal" data-active href="http://www.actuniger.com/sante-education/10106-docteur-djamila-ferjani-le-ministere-de-la-sante-a-rencontre-de-grosses-difficultes-pour-gerer-l-epidemie-de-meningite-au-niger.html" target="_blank" rel="noopener"><span class="meta"><span class="tag">Santé</span>ActuNiger · mai 2015</span><h3>« Le Ministère de la Santé a rencontré de grosses difficultés pour gérer l'épidémie de méningite au Niger »</h3><span class="more">Lire l'article <svg><use href="#i-arrow"/></svg></span></a>
+      </div>
+      <p style="margin-top:22px;font-size:.88rem;color:var(--ink-soft);text-align:center">Voir aussi sa page <a href="https://fr.wikipedia.org/wiki/Djamila_Ferdjani" target="_blank" rel="noopener" style="color:var(--gold-2);font-weight:600">Wikipédia</a>.</p>
+    </div>
+  </section>
+
+  <div class="wrap" id="contact">
+    <div class="dark contact reveal">
+      <div style="position:relative;z-index:1">
+        <p class="eyebrow">Contactez-la</p>
+        <h2>Ensemble, pour la santé et l'avenir des jeunes</h2>
+        <p>Conférences, partenariats, programmes de santé ou de sport : contactez-la par e-mail ou suivez-la sur ses réseaux, où elle s'adresse chaque jour à la jeunesse africaine.</p>
+      </div>
+      <div class="contact-box">
+        <b style="color:var(--gold)">Écrivez-lui</b>
+        <div class="mailrow"><a class="mail" href="mailto:djamiladocteur@gmail.com">djamiladocteur@gmail.com</a><button class="copy-btn" type="button" data-copy="djamiladocteur@gmail.com">Copier</button></div>
+        <a class="btn btn-gold" href="mailto:djamiladocteur@gmail.com" style="justify-self:start">Envoyer un e-mail <svg><use href="#i-mail"/></svg></a>
+        <b style="color:var(--gold);margin-top:6px">Suivez-la</b>
+        <div class="socials">
+          <a class="social" href="https://www.facebook.com/share/1THFYWmUqL/" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg>Facebook</a>
+          <a class="social" href="https://x.com/DjamilaFerdjani" target="_blank" rel="noopener"><svg><use href="#i-x"/></svg>X</a>
+          <a class="social" href="https://www.tiktok.com/@dr.djamila4" target="_blank" rel="noopener"><svg><use href="#i-tt"/></svg>TikTok</a>
+          <a class="social" href="https://www.linkedin.com/in/djamila-ferdjani-a9872652" target="_blank" rel="noopener"><svg><use href="#i-in"/></svg>LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="wrap"><div class="info">
+  <div><h2>Plus d'informations ?</h2><p>N'hésitez pas à la contacter pour une conférence, un partenariat ou un programme de santé ou de sport.</p></div>
+  <a class="btn btn-dark" href="#contact">Contact <svg><use href="#i-arrow"/></svg></a>
+</div></div>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="logo" href="#accueil" aria-label="Retour à l'accueil">
+        <span class="logo-text"><b>Dr Djamila</b><span>Ferdjani</span><small>Médecin · Entrepreneuse</small></span>
+      </a>
+      <p class="about" style="margin:0"><strong>Dr Djamila Ferdjani</strong> est un médecin et militante philanthrope nigérienne, présidente de la Fédération nigérienne de basketball en 2008, fondatrice de la polyclinique ProSante et de l'ONG Med.com.</p>
+      <div class="foot-contact">
+        <h4 style="margin:0">Infos de contact</h4>
+        <span>djamiladocteur@gmail.com</span>
+        <a class="btn btn-gold" href="mailto:djamiladocteur@gmail.com">Envoyer un mail <svg><use href="#i-arrow"/></svg></a>
+        <span>Sur LinkedIn</span>
+        <a class="btn btn-gold" href="https://www.linkedin.com/in/djamila-ferdjani-a9872652" target="_blank" rel="noopener">Voir son profil <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-social">
+      <a href="https://www.facebook.com/share/1THFYWmUqL/" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg>Facebook</a>
+      <a href="https://www.linkedin.com/in/djamila-ferdjani-a9872652" target="_blank" rel="noopener"><svg><use href="#i-in"/></svg>LinkedIn</a>
+      <a href="https://x.com/DjamilaFerdjani" target="_blank" rel="noopener"><svg><use href="#i-x"/></svg>X</a>
+      <a href="https://www.tiktok.com/@dr.djamila4" target="_blank" rel="noopener"><svg><use href="#i-tt"/></svg>TikTok</a>
+    </div>
+    <p class="copy">© 2026 Dr Djamila Ferdjani. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="Revenir en haut"><svg><use href="#i-up"/></svg></button>
+
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var burger = document.getElementById('burger'), nav = document.getElementById('nav');
+  function setMenu(open) { nav.classList.toggle('open', open); burger.setAttribute('aria-expanded', open ? 'true' : 'false'); burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu'); }
+  burger.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false); });
+
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function () { topBtn.classList.toggle('show', window.scrollY > 600); }, { passive: true });
+  topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+
+  /* ---------- motion design ---------- */
+  var root = document.documentElement;
+  root.classList.add('js');
+  var vh = window.innerHeight;
+  // word-by-word headings
+  document.querySelectorAll('.center-head h2, .who h2, .contact h2, .info h2').forEach(function (h) {
+    var words = h.textContent.trim().split(/\s+/);
+    h.innerHTML = words.map(function (w, i) { return '<span class="w" style="--i:' + i + '">' + w + '</span>'; }).join(' ');
+    h.classList.add('split', 'reveal');
+  });
+  // reveal on enter (only elements below the fold start offset, so the first screen is complete at rest)
+  var reveals = [].slice.call(document.querySelectorAll('.reveal'));
+  reveals.forEach(function (el) { if (!reduce && el.getBoundingClientRect().top > vh * .92) el.classList.add('pre'); });
+  if ('IntersectionObserver' in window) {
+    var rio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('pre'); rio.unobserve(e.target); } }); }, { rootMargin: '0px 0px -12% 0px' });
+    reveals.forEach(function (el) { if (el.classList.contains('pre')) rio.observe(el); });
+  } else { reveals.forEach(function (el) { el.classList.remove('pre'); }); }
+
+  var actives = [].slice.call(document.querySelectorAll('[data-active]'));
+  var bars = [].slice.call(document.querySelectorAll('.band-row'));
+  var tl = document.querySelector('.tl');
+  var heroBg = document.querySelector('.hero-bg');
+  var medias = document.getElementById('medias');
+  var progress = document.getElementById('progress');
+  var ticking = false;
+  function frame() {
+    ticking = false;
+    var y = window.scrollY, H = document.documentElement.scrollHeight - vh, mid = vh * .5;
+    progress.style.setProperty('--sp', H > 0 ? (y / H).toFixed(4) : 0);
+    if (!reduce) {
+      if (heroBg && y < vh * 1.2) heroBg.style.transform = 'translateY(' + (y * .3).toFixed(1) + 'px)';
+      bars.forEach(function (b) { var r = b.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) return; var off = (r.top - vh) * parseFloat(b.dataset.speed); b.style.transform = 'translateX(' + (off - 200).toFixed(1) + 'px)'; });
+    }
+    actives.forEach(function (el) { var r = el.getBoundingClientRect(); var c = r.top + r.height / 2; el.classList.toggle('is-active', Math.abs(c - mid) < Math.max(vh * .2, r.height * .45)); });
+    if (tl) { var r = tl.getBoundingClientRect(); tl.style.setProperty('--tp', Math.min(1, Math.max(0, (mid - r.top) / r.height)).toFixed(3)); }
+    if (medias) { var m = medias.getBoundingClientRect(); document.body.classList.toggle('deep', m.top < vh * .45 && m.bottom > vh * .55); }
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', function () { vh = window.innerHeight; onScroll(); });
+  frame();
+
+  // 3D tilt
+  if (!reduce && window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.tilt').forEach(function (c) {
+      c.addEventListener('pointermove', function (e) { var r = c.getBoundingClientRect(); var x = (e.clientX - r.left) / r.width - .5, yy = (e.clientY - r.top) / r.height - .5; c.style.transform = 'perspective(900px) rotateY(' + (x * 8).toFixed(2) + 'deg) rotateX(' + (-yy * 8).toFixed(2) + 'deg) translateY(-6px)'; });
+      c.addEventListener('pointerleave', function () { c.style.transform = ''; });
+    });
+  }
+
+  document.querySelectorAll('.copy-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = b.dataset.copy, done = function () { b.textContent = 'Copié'; setTimeout(function () { b.textContent = 'Copier'; }, 1800); };
+      var sel = function () { var r = document.createRange(); r.selectNodeContents(b.previousElementSibling); var g = getSelection(); g.removeAllRanges(); g.addRange(r); };
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, sel); else sel();
+    });
+  });
+  document.querySelectorAll('.more-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = b.previousElementSibling, open = t.classList.toggle('open');
+      b.textContent = open ? 'Voir moins' : 'Voir plus'; b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  // count-up when a figure scrolls into view (final value is already in the HTML)
+  if (!reduce && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target, end = +el.dataset.count, start = end > 1000 ? end - 40 : 0, t0 = null;
+        io.unobserve(el);
+        function step(ts) { if (!t0) t0 = ts; var p = Math.min((ts - t0) / 1400, 1); el.textContent = Math.round(start + (end - start) * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: .6 });
+    document.querySelectorAll('[data-count]').forEach(function (el) { io.observe(el); });
+  }
+})();
+</script>
+
+</body>
+</html>
