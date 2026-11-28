@@ -288,6 +288,9 @@ section { padding-block: 90px; }
 .post-link { justify-self: start; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: .9rem; color: var(--leaf); text-decoration: none; }
 .post-link svg { width: 18px; height: 18px; transition: transform .25s; }
 .post-link:hover svg { transform: translateX(4px); }
+
+.post-today { position: relative; }
+.today-badge { position: absolute; top: -12px; right: 18px; background: var(--gold); color: #0b2b20; font-weight: 700; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; box-shadow: 0 6px 16px rgba(0,0,0,.15); z-index: 2; }
 .posts-cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 18px; }
 /* info banner */
 .info { margin-top: 90px; background: linear-gradient(120deg, #f5c94a, var(--gold-2)); border-radius: var(--r-lg); padding: 40px clamp(22px, 5vw, 56px); display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; }
@@ -432,7 +435,7 @@ body.deep #medias .center-head p { color: var(--on-night-soft); }
       <a href="#biographie">Biographie</a>
       <a href="#parcours">Parcours</a>
       <a href="#distinctions">Distinctions</a>
-      <a href="#publications">Publications</a>
+      <a href="#reflexion">Réflexion du jour</a>
       <a href="#medias">Médias</a>
       <a href="#presse">Presse</a>
       <a class="cta" href="#contact">Contact</a>
@@ -607,15 +610,16 @@ body.deep #medias .center-head p { color: var(--on-night-soft); }
     </div>
   </div>
 
-  <section id="publications">
+  <section id="reflexion">
     <div class="wrap">
       <div class="center-head">
-        <span class="pill-title" style="background:var(--gold)">Publications <svg width="20" height="20"><use href="#i-down"/></svg></span>
-        <h2>Sur ses réseaux</h2>
-        <p>Ses prises de parole récentes sur Facebook et X : santé publique, réussite, leadership et humanité.</p>
+        <span class="pill-title" style="background:var(--gold)">Réflexion du jour <svg width="20" height="20"><use href="#i-down"/></svg></span>
+        <h2>Ses réflexions sur l&#x27;Afrique et la société</h2>
+        <p>Corruption, gouvernance, santé, éducation, valeurs : les prises de parole de Dr Djamila Ferdjani sur les problèmes sociaux qui freinent l&#x27;Afrique, et sur les pistes pour avancer.</p>
       </div>
       <div class="posts">
-        <article class="post reveal" data-active>
+        <article class="post reveal post-today" data-active>
+          <span class="today-badge">Réflexion du jour</span>
           <header class="post-head">
             <img class="avatar" src="media/avatar.jpg" alt="" width="120" height="120">
             <div class="who-line"><b>Djamila Ferdjani <svg class="verified" viewBox="0 0 24 24" aria-label="compte vérifié"><path fill="#1d9bf0" d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path d="m8 12.3 2.6 2.6L16.2 9.3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>28 novembre 2026 · <svg class="net"><use href="#i-fb"/></svg> Facebook</small></div>
